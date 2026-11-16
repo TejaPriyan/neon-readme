@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/neon-readme.svg?color=7c3aed&style=flat-square)](https://www.npmjs.com/package/neon-readme)
 [![License: MIT](https://img.shields.io/badge/License-MIT-06b6d4.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
-Generate a premium, dark-neon-themed GitHub profile README in under a minute. The CLI validates widgets against working endpoints so badges and widgets don't break.
+Generate a premium, dark-neon-themed GitHub profile README in under a minute. Uses curated dark-neon widgets with automatic [shields.io](https://shields.io) badge fallbacks and URL validation.
 
 ---
 
@@ -13,7 +13,7 @@ Generate a premium, dark-neon-themed GitHub profile README in under a minute. Th
 - **Dark Neon Themes**: Built-in support for Tokyo Night, Radical, and Dracula aesthetics.
 - **Smart Tech Stack Badges**: Integrates with [skillicons.dev](https://skillicons.dev) with automatic fallback to [shields.io](https://shields.io) for any custom technologies.
 - **Dynamic Widgets**: Includes dynamic header banners, rotating typing SVG, GitHub stats, top languages, streak stats, and activity graphs.
-- **Contribution Snake Animation**: Generates a GitHub Actions workflow to render an animated contribution snake.
+- **Contribution Snake Animation**: Generates a GitHub Actions workflow and embeds a dark/light `<picture>` snake animation block in your README.
 - **Zero-Dependency Testing**: Uses Node.js's native test runner (`node --test`).
 
 ---
@@ -58,10 +58,10 @@ npm start
 
 1. **Run the CLI** using one of the methods above.
 2. **Follow the interactive prompts**:
-   - Enter your Name, GitHub username, Role, and Tagline.
+   - Enter your Name, GitHub username, Role/Tagline, and Bio.
    - Enter your current focus areas and tech stack.
    - Pick a neon theme (`Tokyo Night`, `Radical`, or `Dracula`).
-   - Add your social links (LinkedIn, Portfolio) and any featured projects.
+   - Optionally add social links (LinkedIn, Portfolio), featured projects, and the contribution snake workflow.
 3. **Publish your Profile README**:
    - The CLI will generate a `README.md` file (and optional `.github/workflows/snake.yml`).
    - Push this `README.md` to a public GitHub repository named `username/username` (e.g. `TejaPriyan/TejaPriyan`).
@@ -70,8 +70,10 @@ npm start
 
 ## 🛠️ Development & Testing
 
-Run tests locally:
+Run lint and tests locally:
 ```bash
+npm install
+npm run lint
 npm test
 ```
 
@@ -79,8 +81,8 @@ npm test
 
 ## 🤝 Contributing
 
-Contributions are welcome! Check [CONTRIBUTING.md](file:///c:/Users/teja1/OneDrive/Desktop/neon-readme/CONTRIBUTING.md) for details.
+Contributions are welcome! Check [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](file:///c:/Users/teja1/OneDrive/Desktop/neon-readme/LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

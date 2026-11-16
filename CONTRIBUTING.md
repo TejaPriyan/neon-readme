@@ -47,9 +47,10 @@ By participating, you agree to uphold a welcoming, respectful, and inclusive env
    ```bash
    npm link
    ```
-5. **Verify** the CLI works:
+5. **Verify** the CLI works inside a temporary directory (so you don't overwrite the repository's `README.md`):
    ```bash
-   neon-readme --help
+   mkdir test-profile && cd test-profile
+   neon-readme
    ```
 
 ---
@@ -75,9 +76,10 @@ By participating, you agree to uphold a welcoming, respectful, and inclusive env
    npm test
    ```
 
-5. **Test the CLI manually** with various flags to ensure nothing breaks:
+5. **Test the CLI manually** in a temporary directory and walk through the interactive prompts (including themes, optional projects, and the snake workflow):
    ```bash
-   neon-readme --theme cyber --name "Test User" --tagline "Hello World"
+   mkdir test-profile && cd test-profile
+   node ../bin/cli.js
    ```
 
 ---
@@ -86,13 +88,11 @@ By participating, you agree to uphold a welcoming, respectful, and inclusive env
 
 Theme presets are one of the most valuable contributions! To add a new theme:
 
-1. Locate the themes directory/config in the source code.
-2. Follow the existing theme structure (colors, gradients, glow effects, font styles).
-3. Add your theme with a descriptive, lowercase, hyphenated name (e.g., `solar-flare`, `arctic-frost`).
-4. Add a **preview screenshot** of the generated output to the PR description.
+1. Open `THEME_TABLE` in `bin/templates.js` and the theme `choices` list in `bin/cli.js`.
+2. Follow the existing theme structure (`stats`, `streak`, `activity`, and `accent` gradient stops).
+3. Add your theme with a descriptive lowercase key (e.g., `tokyonight`, `radical`, `dracula`) and matching prompt choice.
+4. Add unit test coverage in `test/build.test.js` and a **preview screenshot** of the generated output to the PR description.
 5. Update the theme list in `README.md`.
-
-> **Tip:** Run `neon-readme --list-themes` to see all existing themes for reference.
 
 ---
 
@@ -109,9 +109,9 @@ npm test -- --watch
 ```
 
 ### What to test:
-- **CLI flags** — ensure new flags parse correctly
-- **Theme rendering** — verify output contains expected ANSI/SVG elements
-- **Edge cases** — empty inputs, special characters, very long strings
+- **Template builders & validation** — verify `buildReadme`, `techBadges`, `projectCard`, URL checks, and HTML escaping
+- **Theme rendering** — verify generated Markdown contains expected theme keys and widget URLs
+- **Edge cases** — empty inputs, optional sections, special characters, invalid URLs
 
 ---
 
