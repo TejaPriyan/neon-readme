@@ -1,0 +1,14 @@
+# neon-readme
+
+> Published Node.js CLI utility by Teja Priyan for generating cyber-neon GitHub profile README banners, theme presets, stat cards, and contribution snake animations in under a minute.
+
+## Live URLs
+- [Documentation & Showcase](https://tejapriyan.github.io/neon-readme/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/neon-readme)
+
+## Usage
+- Install or run directly with `npx neon-readme`
+- Interactive prompts choose cyber-neon palettes, developer widgets, automatic badge fallbacks, and optional GitHub Actions snake workflows
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
